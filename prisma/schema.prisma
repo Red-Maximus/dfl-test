@@ -7,13 +7,6 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
-// -------------------------------------------------------
-// Add your models below during the interview exercise.
-// The Placeholder model exists so Prisma can generate
-// its client. Replace it with your real models, then run:
-//   npx prisma migrate dev --name init
-// -------------------------------------------------------
-
 model Placeholder {
   id Int @id @default(autoincrement())
 }
